@@ -1,0 +1,867 @@
+[
+    {
+        "name": "Ajinomoto",
+        "unit": "Kg",
+        "price": 65000
+    },
+    {
+        "name": "Alpukat Mentega",
+        "unit": "Kg",
+        "price": 57000
+    },
+    {
+        "name": "Alumunium Foil Wrap 45 cm",
+        "unit": "Roll",
+        "price": 29000
+    },
+    {
+        "name": "Asparagus",
+        "unit": "Kg",
+        "price": 145000
+    },
+    {
+        "name": "Ati Ampela",
+        "unit": "Pcs",
+        "price": 3500
+    },
+    {
+        "name": "Ayam Dada Filet",
+        "unit": "Kg",
+        "price": 50000
+    },
+    {
+        "name": "Ayam Paha Filet",
+        "unit": "Kg",
+        "price": 45000
+    },
+    {
+        "name": "Baking Paper 40 x 60 cm",
+        "unit": "Lbr",
+        "price": 2500
+    },
+    {
+        "name": "Baso Sapi Sumber Selera",
+        "unit": "Pack",
+        "price": 115000
+    },
+    {
+        "name": "Baun Basil",
+        "unit": "Kg",
+        "price": 300000
+    },
+    {
+        "name": "Bawang Bombay",
+        "unit": "Kg",
+        "price": 35000
+    },
+    {
+        "name": "Bawang Daun",
+        "unit": "Kg",
+        "price": 20000
+    },
+    {
+        "name": "Bawang Merah Kupas",
+        "unit": "Kg",
+        "price": 78000
+    },
+    {
+        "name": "Bawang Putih Bubuk Kupu Kupu 130 gr",
+        "unit": "Btl",
+        "price": 24000
+    },
+    {
+        "name": "Bawang Putih Goreng 150 gr",
+        "unit": "Pack",
+        "price": 25000
+    },
+    {
+        "name": "Bawang Putih Kupas",
+        "unit": "Kg",
+        "price": 75000
+    },
+    {
+        "name": "Beras Rojolele 20 kg",
+        "unit": "Krg",
+        "price": 310000
+    },
+    {
+        "name": "Beras Rojolele 25 kg",
+        "unit": "Krg",
+        "price": 387500
+    },
+    {
+        "name": "Bombay Merah",
+        "unit": "Kg",
+        "price": 69000
+    },
+    {
+        "name": "Buah Naga",
+        "unit": "Kg",
+        "price": 33000
+    },
+    {
+        "name": "Bumbu Halus Rendang",
+        "unit": "Pack",
+        "price": 7000
+    },
+    {
+        "name": "Butter Unsalted 25 Kg",
+        "unit": "Ctn",
+        "price": 4200000
+    },
+    {
+        "name": "Cabe Kering",
+        "unit": "Kg",
+        "price": 105000
+    },
+    {
+        "name": "Cabe Merah Keriting",
+        "unit": "Kg",
+        "price": 80000
+    },
+    {
+        "name": "Cabe Merah TW",
+        "unit": "Kg",
+        "price": 80000
+    },
+    {
+        "name": "Cabe Rawit Merah",
+        "unit": "Kg",
+        "price": 110000
+    },
+    {
+        "name": "Cakwe Medan",
+        "unit": "Pcs",
+        "price": 4000
+    },
+    {
+        "name": "Centong Nasi Plastik",
+        "unit": "Pcs",
+        "price": 6000
+    },
+    {
+        "name": "Champignom",
+        "unit": "Kg",
+        "price": 60000
+    },
+    {
+        "name": "Chicken Lap Ciong 500 gr",
+        "unit": "Pack",
+        "price": 62000
+    },
+    {
+        "name": "Chops Stik Disposible",
+        "unit": "Pack",
+        "price": 9000
+    },
+    {
+        "name": "Cilantro \/ Daun Ketumbar",
+        "unit": "Kg",
+        "price": 200000
+    },
+    {
+        "name": "Coca Cola 250 ml",
+        "unit": "Can",
+        "price": 7000
+    },
+    {
+        "name": "Coriander Leaves \/ Daun Ketumbar",
+        "unit": "Kg",
+        "price": 200000
+    },
+    {
+        "name": "Country Kitchen Mapple Syrup 710 Ml",
+        "unit": "Btl",
+        "price": 120000
+    },
+    {
+        "name": "Cuka Dixi  650 ml",
+        "unit": "Btl",
+        "price": 21000
+    },
+    {
+        "name": "Cumi Asin",
+        "unit": "Kg",
+        "price": 175000
+    },
+    {
+        "name": "Daun Basil",
+        "unit": "Kg",
+        "price": 300000
+    },
+    {
+        "name": "Daun Bawang",
+        "unit": "Kg",
+        "price": 30000
+    },
+    {
+        "name": "Daun Bawang Cung",
+        "unit": "Kg",
+        "price": 70000
+    },
+    {
+        "name": "Daun Jeruk",
+        "unit": "Kg",
+        "price": 75000
+    },
+    {
+        "name": "Daun Mint",
+        "unit": "Kg",
+        "price": 40000
+    },
+    {
+        "name": "Daun Salam",
+        "unit": "Kg",
+        "price": 15000
+    },
+    {
+        "name": "Delmonte Sambal Extra Hot",
+        "unit": "Pcs",
+        "price": 24000
+    },
+    {
+        "name": "Ebi Kering",
+        "unit": "Kg",
+        "price": 199000
+    },
+    {
+        "name": "Edamame",
+        "unit": "Kg",
+        "price": 40000
+    },
+    {
+        "name": "F F Shoustring Golden Farm 1 kg",
+        "unit": "Pack",
+        "price": 60000
+    },
+    {
+        "name": "Fina Sause Bangkok 340 gr",
+        "unit": "Btl",
+        "price": 23000
+    },
+    {
+        "name": "Garam Dholpin",
+        "unit": "Kg",
+        "price": 16500
+    },
+    {
+        "name": "Goldenfill Selai Blueberri",
+        "unit": "Pcs",
+        "price": 53000
+    },
+    {
+        "name": "Gula Aren",
+        "unit": "Kg",
+        "price": 35000
+    },
+    {
+        "name": "Gulaku 1 kg",
+        "unit": "Kg",
+        "price": 20500
+    },
+    {
+        "name": "Hand Gloves",
+        "unit": "Pack",
+        "price": 12000
+    },
+    {
+        "name": "Hati Ayam",
+        "unit": "Pcs",
+        "price": 1500
+    },
+    {
+        "name": "Hercules Baking Powder  110 gr",
+        "unit": "Can",
+        "price": 54000
+    },
+    {
+        "name": "Housin Sause Le Kum Kie  240 gr",
+        "unit": "Btl",
+        "price": 68000
+    },
+    {
+        "name": "Jahe",
+        "unit": "Kg",
+        "price": 32000
+    },
+    {
+        "name": "Jamur Shitake Kering",
+        "unit": "Kg",
+        "price": 160000
+    },
+    {
+        "name": "Jays Indian Curry  65 gr",
+        "unit": "Btl",
+        "price": 24000
+    },
+    {
+        "name": "Jays Thyme  27 gr",
+        "unit": "Btl",
+        "price": 25000
+    },
+    {
+        "name": "Jays Turmenic Powder  55 gr",
+        "unit": "Btl",
+        "price": 21000
+    },
+    {
+        "name": "Jeruk Limo",
+        "unit": "Kg",
+        "price": 26000
+    },
+    {
+        "name": "Jeruk Nipis",
+        "unit": "Kg",
+        "price": 14000
+    },
+    {
+        "name": "Jeruk Sunkist",
+        "unit": "Kg",
+        "price": 40000
+    },
+    {
+        "name": "Kacang Mede",
+        "unit": "Kg",
+        "price": 135000
+    },
+    {
+        "name": "Kacang Panjang",
+        "unit": "Kg",
+        "price": 42000
+    },
+    {
+        "name": "Kacang Tanah",
+        "unit": "Kg",
+        "price": 42000
+    },
+    {
+        "name": "Kafe Cream 500 gr",
+        "unit": "Pack",
+        "price": 56000
+    },
+    {
+        "name": "Kalala Air Kelapa Muda 600 ml",
+        "unit": "Btl",
+        "price": 36000
+    },
+    {
+        "name": "Kecap Asin Angsa 600 ml",
+        "unit": "Btl",
+        "price": 29000
+    },
+    {
+        "name": "Kecap Ikan Squid 300 ml",
+        "unit": "Btl",
+        "price": 28500
+    },
+    {
+        "name": "Kedondong",
+        "unit": "Kg",
+        "price": 40000
+    },
+    {
+        "name": "Keju Kraft Single",
+        "unit": "Pack",
+        "price": 23500
+    },
+    {
+        "name": "Kemiri",
+        "unit": "kg",
+        "price": 90000
+    },
+    {
+        "name": "Kencur",
+        "unit": "Kg",
+        "price": 79000
+    },
+    {
+        "name": "Kentang Dieng",
+        "unit": "Kg",
+        "price": 26000
+    },
+    {
+        "name": "Ketumbar",
+        "unit": "Kg",
+        "price": 47000
+    },
+    {
+        "name": "Kewpie Salad Dressing Caesar 200 ml",
+        "unit": "Btl",
+        "price": 47000
+    },
+    {
+        "name": "Kewpie Salad Dressing Soy Sauce 200 ml",
+        "unit": "Btl",
+        "price": 38000
+    },
+    {
+        "name": "Kikkoman Soy Sauce 1,6 Lt",
+        "unit": "Btl",
+        "price": 162000
+    },
+    {
+        "name": "Kikoman Sause Manis Jepang 250 gr",
+        "unit": "Btl",
+        "price": 29000
+    },
+    {
+        "name": "Knor Chiken Powder 1 kg",
+        "unit": "Pack",
+        "price": 120000
+    },
+    {
+        "name": "Kol Putih",
+        "unit": "Kg",
+        "price": 9500
+    },
+    {
+        "name": "Kol Ungu",
+        "unit": "Kg",
+        "price": 45000
+    },
+    {
+        "name": "Kunyit",
+        "unit": "Kg",
+        "price": 26000
+    },
+    {
+        "name": "Kyuri",
+        "unit": "Kg",
+        "price": 25000
+    },
+    {
+        "name": "Labu Parang",
+        "unit": "Kg",
+        "price": 16000
+    },
+    {
+        "name": "Lada Hitam Bubuk Kupu Kupu 83 gr",
+        "unit": "Btl",
+        "price": 27000
+    },
+    {
+        "name": "Lada Hitam Utuh 1 kg",
+        "unit": "Pack",
+        "price": 180000
+    },
+    {
+        "name": "Lada Putih Bubuk 250 gr",
+        "unit": "Pack",
+        "price": 90000
+    },
+    {
+        "name": "Lap Ciong Ayam",
+        "unit": "Pack",
+        "price": 62000
+    },
+    {
+        "name": "Layu Chlily Oil 33 gr",
+        "unit": "Btl",
+        "price": 45000
+    },
+    {
+        "name": "Lemon Impor",
+        "unit": "Kg",
+        "price": 45000
+    },
+    {
+        "name": "Lengkuas",
+        "unit": "Kg",
+        "price": 22000
+    },
+    {
+        "name": "Lettucce",
+        "unit": "Kg",
+        "price": 45000
+    },
+    {
+        "name": "Lobak Merah",
+        "unit": "Kg",
+        "price": 53000
+    },
+    {
+        "name": "Madu Nusantara 650 ml",
+        "unit": "Btl",
+        "price": 170000
+    },
+    {
+        "name": "Mangga",
+        "unit": "Kg",
+        "price": 57000
+    },
+    {
+        "name": "Mangga Harum Manis",
+        "unit": "Kg",
+        "price": 57000
+    },
+    {
+        "name": "Mayoneise Kewpie 1 kg",
+        "unit": "Pack",
+        "price": 75000
+    },
+    {
+        "name": "Megi Blok 100 gr",
+        "unit": "Pack",
+        "price": 30000
+    },
+    {
+        "name": "Melon",
+        "unit": "Kg",
+        "price": 25000
+    },
+    {
+        "name": "Mesclun",
+        "unit": "Pack",
+        "price": 70000
+    },
+    {
+        "name": "Minyak Goreng Bimoli 18 Lt",
+        "unit": "Jrg",
+        "price": 409000
+    },
+    {
+        "name": "Nanas Sunpride Kupas",
+        "unit": "Pack",
+        "price": 25000
+    },
+    {
+        "name": "Ngo Hiong Kupu Kupu  23 gr",
+        "unit": "Btl",
+        "price": 15000
+    },
+    {
+        "name": "Ouster Sause Cap Panda  770 gr",
+        "unit": "Btl",
+        "price": 79000
+    },
+    {
+        "name": "Oyster Sause Cap Panda 510 gr",
+        "unit": "Btl",
+        "price": 62000
+    },
+    {
+        "name": "Pakcoy",
+        "unit": "Kg",
+        "price": 30000
+    },
+    {
+        "name": "Palm Suiker 250 gr",
+        "unit": "Pack",
+        "price": 13000
+    },
+    {
+        "name": "Paprika Hijau",
+        "unit": "Kg",
+        "price": 55000
+    },
+    {
+        "name": "Paprika Merah",
+        "unit": "Kg",
+        "price": 140000
+    },
+    {
+        "name": "Parmesan",
+        "unit": "Kg",
+        "price": 260000
+    },
+    {
+        "name": "Parsley",
+        "unit": "Kg",
+        "price": 130000
+    },
+    {
+        "name": "Petis Raja Udang 1 kg",
+        "unit": "Pack",
+        "price": 79000
+    },
+    {
+        "name": "Pewarna Merah Tua Kupu Kupu  30 ml",
+        "unit": "Btl",
+        "price": 7000
+    },
+    {
+        "name": "Pipping Bag Segitiga",
+        "unit": "Pack",
+        "price": 23000
+    },
+    {
+        "name": "Pisang Sunpride",
+        "unit": "Kg",
+        "price": 27000
+    },
+    {
+        "name": "Plastik 1 Kg",
+        "unit": "Pack",
+        "price": 12000
+    },
+    {
+        "name": "Plastik Roll",
+        "unit": "Roll",
+        "price": 37000
+    },
+    {
+        "name": "Plastik Tahan Panas 2 Kg",
+        "unit": "Pack",
+        "price": 13000
+    },
+    {
+        "name": "Plastik Wrap 35 cm",
+        "unit": "Roll",
+        "price": 26000
+    },
+    {
+        "name": "Popo Mie Telur 1 kg",
+        "unit": "Pack",
+        "price": 39500
+    },
+    {
+        "name": "Potato Flakes Knorr 500 gr",
+        "unit": "Pack",
+        "price": 85000
+    },
+    {
+        "name": "Rawit Hijau",
+        "unit": "Kg",
+        "price": 52000
+    },
+    {
+        "name": "Rawit Merah",
+        "unit": "Kg",
+        "price": 105000
+    },
+    {
+        "name": "Red Radish \/ Lobak Merah",
+        "unit": "Kg",
+        "price": 53000
+    },
+    {
+        "name": "Rice Vinegar 500  Ml",
+        "unit": "Btl",
+        "price": 27000
+    },
+    {
+        "name": "Roti Sari Roti 10 s",
+        "unit": "Pack",
+        "price": 19000
+    },
+    {
+        "name": "Royco 1 kg",
+        "unit": "Pack",
+        "price": 55000
+    },
+    {
+        "name": "Rumput Laut  20 gr",
+        "unit": "Pack",
+        "price": 39000
+    },
+    {
+        "name": "Sakura Tofu 300 gr",
+        "unit": "Pack",
+        "price": 25000
+    },
+    {
+        "name": "Salad Oil Golden Bridge 1 Lt",
+        "unit": "Btl",
+        "price": 99000
+    },
+    {
+        "name": "Santan Kara 200 gr",
+        "unit": "Pcs",
+        "price": 19000
+    },
+    {
+        "name": "Sause Sambal Laogan",
+        "unit": "Kg",
+        "price": 65000
+    },
+    {
+        "name": "Sawi Putih",
+        "unit": "Kg",
+        "price": 15000
+    },
+    {
+        "name": "Sayap Ayam",
+        "unit": "Kg",
+        "price": 35000
+    },
+    {
+        "name": "Sayur Asem",
+        "unit": "Pack",
+        "price": 7000
+    },
+    {
+        "name": "Selada Keriting",
+        "unit": "Kg",
+        "price": 39000
+    },
+    {
+        "name": "Semangka",
+        "unit": "Kg",
+        "price": 18000
+    },
+    {
+        "name": "Sereh",
+        "unit": "Kg",
+        "price": 20000
+    },
+    {
+        "name": "Sesame Oil Chee Sang 750 ml",
+        "unit": "Btl",
+        "price": 340000
+    },
+    {
+        "name": "Shimeji Kuning",
+        "unit": "Px",
+        "price": 13000
+    },
+    {
+        "name": "Shimeji Putih",
+        "unit": "Px",
+        "price": 13000
+    },
+    {
+        "name": "Simeji Coklat",
+        "unit": "Pack",
+        "price": 13000
+    },
+    {
+        "name": "Simeji Putih",
+        "unit": "Pack",
+        "price": 13000
+    },
+    {
+        "name": "Singkong Frozen",
+        "unit": "Pack",
+        "price": 34000
+    },
+    {
+        "name": "Smoked Beef Aroma",
+        "unit": "Kg",
+        "price": 170000
+    },
+    {
+        "name": "Soun Bersama",
+        "unit": "Pack",
+        "price": 17000
+    },
+    {
+        "name": "Spon Kawat",
+        "unit": "Pcs",
+        "price": 12000
+    },
+    {
+        "name": "Stroberi 250 gr",
+        "unit": "Pack",
+        "price": 25000
+    },
+    {
+        "name": "Tabasco 60 ml",
+        "unit": "Btl",
+        "price": 73000
+    },
+    {
+        "name": "Tahu Pong",
+        "unit": "Pcs",
+        "price": 700
+    },
+    {
+        "name": "Tahu Putih Cina",
+        "unit": "Pcs",
+        "price": 7000
+    },
+    {
+        "name": "Telor Ayam  Negeri",
+        "unit": "Kg",
+        "price": 35000
+    },
+    {
+        "name": "Telor Ayam  Omega",
+        "unit": "Kg",
+        "price": 41000
+    },
+    {
+        "name": "Telur Puyuh",
+        "unit": "Kg",
+        "price": 50000
+    },
+    {
+        "name": "Tempe",
+        "unit": "Pcs",
+        "price": 8000
+    },
+    {
+        "name": "Tepung Beras Rose Brand",
+        "unit": "Kg",
+        "price": 9000
+    },
+    {
+        "name": "Tepung Cakra 1 kg",
+        "unit": "Kg",
+        "price": 16000
+    },
+    {
+        "name": "Tepung Kanji Rose Brand",
+        "unit": "Kg",
+        "price": 8000
+    },
+    {
+        "name": "Tepung Kunci Biru 1 kg",
+        "unit": "Kg",
+        "price": 14500
+    },
+    {
+        "name": "Tepung Sagu Tani",
+        "unit": "Kg",
+        "price": 36000
+    },
+    {
+        "name": "Terasi ABC isi 20",
+        "unit": "Pack",
+        "price": 10000
+    },
+    {
+        "name": "Tetelan Sapi",
+        "unit": "Kg",
+        "price": 95000
+    },
+    {
+        "name": "Timun",
+        "unit": "Kg",
+        "price": 14000
+    },
+    {
+        "name": "Tomat Cherry",
+        "unit": "kg",
+        "price": 35000
+    },
+    {
+        "name": "Tomat Merah",
+        "unit": "Kg",
+        "price": 29000
+    },
+    {
+        "name": "Tong Chai",
+        "unit": "Pack",
+        "price": 17000
+    },
+    {
+        "name": "Tongkol Cue",
+        "unit": "Kg",
+        "price": 95000
+    },
+    {
+        "name": "Trufle Oil 200 ml",
+        "unit": "Btl",
+        "price": 200000
+    },
+    {
+        "name": "Udang Kupas",
+        "unit": "Kg",
+        "price": 245000
+    },
+    {
+        "name": "Wortel",
+        "unit": "Kg",
+        "price": 17000
+    }
+]
